@@ -1,73 +1,117 @@
-# Welcome to your Lovable project
+# CareFlow AI 🏥🤖
 
-## Project info
+## Overview
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+CareFlow AI is an AI-powered Hospital Triage and Patient Flow Management System designed to improve patient care, optimize hospital resources, and assist healthcare professionals in making faster and more informed decisions.
 
-## How can I edit this code?
+The platform combines Machine Learning, Large Language Models (LLMs), real-time patient monitoring, and hospital resource management to streamline the complete patient journey from admission to treatment allocation.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## Problem Statement
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Hospitals often face challenges such as:
 
-Changes made via Lovable will be committed automatically to this repo.
+- Overcrowded emergency departments
+- Delayed patient prioritization
+- Inefficient bed allocation
+- Lack of centralized patient risk assessment
+- Manual processing of medical records
+- Difficulty in resource management during peak demand
 
-**Use your preferred IDE**
+CareFlow AI addresses these issues through intelligent triage, automated department assignment, and real-time hospital resource monitoring.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Key Features
 
-Follow these steps:
+### 🩺 Smart Patient Triage
+- Collects patient information through:
+  - Manual data entry
+  - Simulated patient data
+  - EMR/EHR document uploads
+- Evaluates patient condition using AI models.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### 🤖 AI Risk Prediction
+- Analyzes:
+  - Vital signs
+  - Symptoms
+  - Medical history
+  - Clinical indicators
+- Predicts patient risk level:
+  - Low Risk
+  - Medium Risk
+  - High Risk
+  - Critical
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 💡 LLM-Based Medical Explanation
+- Generates easy-to-understand explanations for:
+  - Risk predictions
+  - Department recommendations
+  - Clinical reasoning
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 🏥 Automated Department Assignment
+Assigns patients to the most appropriate department such as:
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+- Emergency
+- Cardiology
+- Neurology
+- Orthopedics
+- General Medicine
+- Pediatrics
 
-**Edit a file directly in GitHub**
+### 🛏️ Bed Management System
+- Real-time bed availability tracking
+- Automatic bed allocation
+- Manual bed adjustment by hospital staff
+- Ward and department mapping
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### ⚠️ Resource Scarcity Detection
+- Detects department overcrowding
+- Generates shortage alerts
+- Supports proactive resource planning
 
-**Use GitHub Codespaces**
+### 📊 Hospital Dashboard
+Provides administrators with:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- Patient distribution overview
+- Department-wise load analysis
+- Bed occupancy status
+- Risk-level analytics
+- Resource utilization insights
 
-## What technologies are used for this project?
+### 🌍 Multilingual Support
+- Supports communication in multiple languages
+- Enhances accessibility for diverse patient populations
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## System Workflow
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+```text
+Patient Entry
+      │
+      ▼
+Data Collection
+(Manual / Simulation / EMR-EHR Upload)
+      │
+      ▼
+Data Standardization
+      │
+      ▼
+ML Risk Prediction
+      │
+      ▼
+LLM Clinical Explanation
+      │
+      ▼
+Department Assignment
+      │
+      ▼
+Bed Allocation
+      │
+      ▼
+Hospital Dashboard Update
+      │
+      ▼
+Scarcity & Risk Monitoring
